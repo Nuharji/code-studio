@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.13.1 — 2026-11-30
+- Fixed: with many open tabs the right panel / dock no longer gets pushed out of the window (layouts with the panels beside the work area, e.g. Focus, Proton, Custom).
+
 ## 0.13.0 — 2026-11-25
 Git blame and file history (P-004):
 - Git → Annotate with Git Blame: the date and author of the last change in front of each block of lines, shaded by age (newer is stronger); lines you haven't committed yet are marked. Click an annotation to open that commit in the file's history. Works on the text in the editor, so unsaved changes count as not committed yet.
